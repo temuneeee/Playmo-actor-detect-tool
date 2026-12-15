@@ -1,0 +1,8 @@
+speechbrain>=1.0
+scikit-learn
+librosa
+soundfile
+numpy
+scipy
+opencv-python-headless
+python_speech_features
